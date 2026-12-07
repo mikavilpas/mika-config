@@ -12,15 +12,15 @@ packages:
   - packages/*
 catalog:
   "@arethetypeswrong/cli": 0.18.5
-  "@changesets/changelog-github": 2.0.0
+  "@changesets/changelog-github": 2.0.1
   "@changesets/cli": 3.1.0
   "@types/node": 26.6.11
   eslint-plugin-no-only-tests: 3.4.0
-  knip: 6.49.0
+  knip: 6.51.1
   oxfmt: 0.81.0
   oxlint: 1.96.0
   oxlint-tsgolint: 7.0.2009
   re2: 1.27.2
-  syncpack: 15.3.5
+  syncpack: 15.4.0
   typescript: 7.0.2
   vitest: 5.1.2
