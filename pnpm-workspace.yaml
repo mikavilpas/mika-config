@@ -16,11 +16,11 @@ catalog:
   "@changesets/cli": 3.1.0
   "@types/node": 26.6.11
   eslint-plugin-no-only-tests: 3.4.0
-  knip: 6.52.0
+  knip: 6.53.0
   oxfmt: 0.81.0
   oxlint: 1.96.0
   oxlint-tsgolint: 7.0.2009
   re2: 1.27.2
-  syncpack: 15.4.0
+  syncpack: 15.5.0
   typescript: 7.0.2
   vitest: 5.1.2
