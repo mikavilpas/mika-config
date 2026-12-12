@@ -16,7 +16,7 @@ catalog:
   "@changesets/cli": 3.1.0
   "@types/node": 26.6.11
   eslint-plugin-no-only-tests: 3.4.0
-  knip: 6.53.0
+  knip: 6.54.0
   oxfmt: 0.82.0
   oxlint: 1.97.0
   oxlint-tsgolint: 7.0.2009
