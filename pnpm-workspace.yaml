@@ -17,8 +17,8 @@ catalog:
   "@types/node": 26.6.12
   eslint-plugin-no-only-tests: 3.4.0
   knip: 6.56.0
-  oxfmt: 0.82.0
-  oxlint: 1.97.0
+  oxfmt: 0.83.0
+  oxlint: 1.98.0
   oxlint-tsgolint: 7.0.2009
   re2: 1.27.2
   syncpack: 15.5.0
