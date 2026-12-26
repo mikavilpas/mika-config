@@ -211,8 +211,8 @@ catalogs:
       specifier: 7.1.2000
       version: 7.1.2000
     re2:
-      specifier: 1.27.2
-      version: 1.27.2
+      specifier: 1.27.3
+      version: 1.27.3
     syncpack:
       specifier: 15.6.0
       version: 15.6.0
@@ -307,7 +307,7 @@ importers:
     devDependencies:
       re2:
         specifier: 'catalog:'
-        version: 1.27.2
+        version: 1.27.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
@@ -1647,8 +1647,8 @@ packages:
     resolution: {integrity: sha512-FYgfaA69XZ93zaXLoMNQ+ViDXGGBgR8aLh03txzcFhV+9xOXx7+8DLCULrKKpR9+GsH9ZfHm82aSUPpozX0Ztg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  re2@1.27.2:
-    resolution: {integrity: sha512-bjhBWehTN+8J7Ch3PxCSvqySP/E2jh/pDKFy0kCNm/a4ZmkrtcsHw+/ziE7JCMVyB/iYuhzgc3mrY3gKp7JSRw==}
+  re2@1.27.3:
+    resolution: {integrity: sha512-H9ikE0xGHDPINJcZR95zVGSnoBoxDCc1nArORNkdCngloaXaLdWw516yUXYhjx0Cwjq5niD8WgUCNOUniRrYoA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   require-directory@2.1.1:
@@ -2958,7 +2958,7 @@ snapshots:
 
   proc-log@7.0.0: {}
 
-  re2@1.27.2:
+  re2@1.27.3:
     dependencies:
       install-artifact-from-github: 1.8.1
       nan: 2.30.0
