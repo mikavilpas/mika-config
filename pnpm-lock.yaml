@@ -211,8 +211,8 @@ catalogs:
       specifier: 7.1.2000
       version: 7.1.2000
     re2:
-      specifier: 1.27.3
-      version: 1.27.3
+      specifier: 1.28.0
+      version: 1.28.0
     syncpack:
       specifier: 15.6.0
       version: 15.6.0
@@ -307,7 +307,7 @@ importers:
     devDependencies:
       re2:
         specifier: 'catalog:'
-        version: 1.27.3
+        version: 1.28.0
       vitest:
         specifier: 'catalog:'
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
@@ -1409,8 +1409,8 @@ packages:
   import-meta-resolve@4.2.0:
     resolution: {integrity: sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg==}
 
-  install-artifact-from-github@1.8.1:
-    resolution: {integrity: sha512-lV8dRlR/3i6Tk4X9agaqhMRY6ScVU3YOuKse0VRnP9+rUWfImeCjo1TeAefXEauNVF3a8QgOb6jW3CZJetVopw==}
+  install-artifact-from-github@1.8.2:
+    resolution: {integrity: sha512-Uau887qUh80TQuPmIORq+gm8uCbe7ea5X+NprRX5jPkczi9PxooQ9Djp7GIOt8wBO1mtexcAwOBB9IlAwHGEhw==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -1642,8 +1642,8 @@ packages:
     resolution: {integrity: sha512-FYgfaA69XZ93zaXLoMNQ+ViDXGGBgR8aLh03txzcFhV+9xOXx7+8DLCULrKKpR9+GsH9ZfHm82aSUPpozX0Ztg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  re2@1.27.3:
-    resolution: {integrity: sha512-H9ikE0xGHDPINJcZR95zVGSnoBoxDCc1nArORNkdCngloaXaLdWw516yUXYhjx0Cwjq5niD8WgUCNOUniRrYoA==}
+  re2@1.28.0:
+    resolution: {integrity: sha512-C+p18zlpgLhGRUGoAgoZucSMn9NDISX/YBQt9ocy3Mb4UyNuIoAc4kK4t5lC/05IG4uOjmvr4/NFu8uty2YzlA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   require-directory@2.1.1:
@@ -2679,7 +2679,7 @@ snapshots:
 
   import-meta-resolve@4.2.0: {}
 
-  install-artifact-from-github@1.8.1: {}
+  install-artifact-from-github@1.8.2: {}
 
   is-fullwidth-code-point@3.0.0: {}
 
@@ -2947,9 +2947,9 @@ snapshots:
 
   proc-log@7.0.0: {}
 
-  re2@1.27.3:
+  re2@1.28.0:
     dependencies:
-      install-artifact-from-github: 1.8.1
+      install-artifact-from-github: 1.8.2
       nan: 2.30.0
       node-gyp: 13.2.0
 
