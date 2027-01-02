@@ -22,6 +22,9 @@
   "references": [
     {
       "path": "packages/oxfmt-config"
+    },
+    {
+      "path": "packages/commitlint-rs-action"
     }
   ],
   "include": ["./*.ts", "./packages/renovate-config/*.ts"]

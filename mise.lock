@@ -49,6 +49,45 @@ checksum_source = "mise-versions"
 url = "https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/orhun/git-cliff/releases/assets/573487227"
 
+[[tools."github:KeisukeYamashita/commitlint-rs"]]
+version = "0.2.6"
+backend = "github:KeisukeYamashita/commitlint-rs"
+specifiers = ["0.2.6"]
+unsupported_platforms = [
+    "linux-arm64",
+    "linux-arm64-musl",
+]
+
+[tools."github:KeisukeYamashita/commitlint-rs"."platforms.linux-x64"]
+checksum = "sha256:171b0682df8479083c70d03930b42c3840b7c254187556df1632084434f0aed6"
+url = "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/KeisukeYamashita/commitlint-rs/releases/assets/913944870"
+provenance = "github-attestations"
+
+[tools."github:KeisukeYamashita/commitlint-rs"."platforms.linux-x64-musl"]
+checksum = "sha256:171b0682df8479083c70d03930b42c3840b7c254187556df1632084434f0aed6"
+url = "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/KeisukeYamashita/commitlint-rs/releases/assets/913944870"
+provenance = "github-attestations"
+
+[tools."github:KeisukeYamashita/commitlint-rs"."platforms.macos-arm64"]
+checksum = "sha256:29c9012937e915ebb363f3babc3bea8ff358d6988007451612dc521c9f9d66ae"
+url = "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/KeisukeYamashita/commitlint-rs/releases/assets/913945021"
+provenance = "github-attestations"
+
+[tools."github:KeisukeYamashita/commitlint-rs"."platforms.macos-x64"]
+checksum = "sha256:5de1518f3d5ef000a850cf4d8df60f1c55fbef82458dbf19aed3e872f6e63bb0"
+url = "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/KeisukeYamashita/commitlint-rs/releases/assets/913944942"
+provenance = "github-attestations"
+
+[tools."github:KeisukeYamashita/commitlint-rs"."platforms.windows-x64"]
+checksum = "sha256:5a09f61f8c726b72f85043fb6b9079f3081c75230dcb330cfb54be3aef47afe7"
+url = "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/KeisukeYamashita/commitlint-rs/releases/assets/913944899"
+provenance = "github-attestations"
+
 [[tools.node]]
 version = "26.15.1"
 backend = "core:node"

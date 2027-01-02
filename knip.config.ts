@@ -7,6 +7,10 @@ config.workspaces = {
       "@changesets/cli",
     ],
   },
+  "packages/commitlint-rs-action": {
+    // installed on the system, not with pnpm
+    ignoreBinaries: ["mise"],
+  },
 }
 
 export default config
