@@ -47,6 +47,48 @@ jobs:
       - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
       - run: pnpm knip
 
+  commitlint:
+    runs-on: ubuntu-26.04
+    name: commitlint
+    steps:
+      - name: Compute fetch depth
+        id: depth
+        shell: bash
+        env:
+          # `+ 1` to include the PR base commit so commitlint can determine the range
+          COMMITS: ${{ github.event.pull_request.commits }}
+        run: |
+          echo "Linting $COMMITS commits"
+          echo "value=$((COMMITS + 1))" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout PR
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: ${{ steps.depth.outputs.value }}
+          persist-credentials: false
+
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
+      - name: Print versions
+        run: |
+          git --version
+          node --version
+          pnpm --version
+          pnpm exec commitlint --version
+      - name: Validate PR commits with commitlint
+        if: github.event_name == 'pull_request'
+        run: |
+          # https://commitlint.js.org/guides/ci-setup.html#github-actions
+          pnpm exec commitlint --from ${{ github.event.pull_request.base.sha }} --to ${{ github.event.pull_request.head.sha }} --verbose
+
+      - name: Validate current commit (last commit) with commitlint
+        if: github.event_name == 'push'
+        run: npx commitlint --last --verbose
+
+      - name: Validate PR commits with commitlint
+        if: github.event_name == 'pull_request'
+        run: |
+          npx commitlint --from ${{ github.event.pull_request.base.sha }} --to ${{ github.event.pull_request.head.sha }} --verbose
+
   lint:
     if: ${{ always() }}
     needs:
@@ -54,6 +96,7 @@ jobs:
       - oxlint
       - syncpack
       - actionlint
+      - commitlint
     runs-on: ubuntu-26.04
     permissions:
       contents: read

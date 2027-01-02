@@ -12,6 +12,8 @@
   "devDependencies": {
     "@changesets/changelog-github": "catalog:",
     "@changesets/cli": "catalog:",
+    "@commitlint/cli": "catalog:",
+    "@mikavilpas/commitlint-config": "workspace:*",
     "@mikavilpas/knip-config": "workspace:*",
     "@mikavilpas/oxfmt-config": "workspace:*",
     "@mikavilpas/oxlint-config": "workspace:*",

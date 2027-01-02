@@ -1,0 +1,47 @@
+{
+  "name": "@mikavilpas/commitlint-config",
+  "version": "0.0.0",
+  "description": "The commitlint config Mika Vilpas uses in personal projects.",
+  "keywords": [
+    "commitlint",
+    "config",
+    "formatter"
+  ],
+  "homepage": "https://github.com/mikavilpas/mika-config/tree/main/packages/commitlint-config#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikavilpas/mika-config.git",
+    "directory": "packages/commitlint-config"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./commitlint.config.ts"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/commitlint.config.d.ts",
+        "import": "./dist/commitlint.config.js"
+      }
+    },
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -f ./*.tgz && tsc && pnpm pack && attw ./*.tgz; status=$?; rm -f ./*.tgz; exit $status",
+    "prepack": "tsc"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "catalog:",
+    "@commitlint/config-conventional": "catalog:",
+    "@commitlint/lint": "catalog:",
+    "@commitlint/load": "catalog:",
+    "@commitlint/types": "catalog:"
+  },
+  "peerDependencies": {
+    "@commitlint/config-conventional": ">=21.3.0"
+  }
+}
